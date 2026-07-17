@@ -1,0 +1,7 @@
+{
+  "name": "big-box-thailand-website",
+  "private": true,
+  "scripts": {
+    "build": "rm -rf dist && mkdir -p dist && cp index.html styles.css dist/ && cp -R public dist/public"
+  }
+}
